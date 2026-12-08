@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sherif0786/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0399-evaluate-division](https://github.com/sherif0786/leetcode/tree/master/0399-evaluate-division) |
+| [0500-keyboard-row](https://github.com/sherif0786/leetcode/tree/master/0500-keyboard-row) |
 | [0804-unique-morse-code-words](https://github.com/sherif0786/leetcode/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/sherif0786/leetcode/tree/master/0811-subdomain-visit-count) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sherif0786/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0376-wiggle-subsequence](https://github.com/sherif0786/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0384-shuffle-an-array](https://github.com/sherif0786/leetcode/tree/master/0384-shuffle-an-array) |
 | [0399-evaluate-division](https://github.com/sherif0786/leetcode/tree/master/0399-evaluate-division) |
+| [0500-keyboard-row](https://github.com/sherif0786/leetcode/tree/master/0500-keyboard-row) |
 | [0553-optimal-division](https://github.com/sherif0786/leetcode/tree/master/0553-optimal-division) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/sherif0786/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0804-unique-morse-code-words](https://github.com/sherif0786/leetcode/tree/master/0804-unique-morse-code-words) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/sherif0786/leetcode/tree/master/0041-first-missing-positive) |
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
 | [0217-contains-duplicate](https://github.com/sherif0786/leetcode/tree/master/0217-contains-duplicate) |
+| [0500-keyboard-row](https://github.com/sherif0786/leetcode/tree/master/0500-keyboard-row) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/sherif0786/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0804-unique-morse-code-words](https://github.com/sherif0786/leetcode/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/sherif0786/leetcode/tree/master/0811-subdomain-visit-count) |
