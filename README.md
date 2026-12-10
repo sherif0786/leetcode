@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/sherif0786/leetcode/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/sherif0786/leetcode/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
+| [0257-binary-tree-paths](https://github.com/sherif0786/leetcode/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sherif0786/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0399-evaluate-division](https://github.com/sherif0786/leetcode/tree/master/0399-evaluate-division) |
 | [0500-keyboard-row](https://github.com/sherif0786/leetcode/tree/master/0500-keyboard-row) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sherif0786/leetcode/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/sherif0786/leetcode/tree/master/0257-binary-tree-paths) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0257-binary-tree-paths](https://github.com/sherif0786/leetcode/tree/master/0257-binary-tree-paths) |
 | [0399-evaluate-division](https://github.com/sherif0786/leetcode/tree/master/0399-evaluate-division) |
 ## Breadth-First Search
 |  |
@@ -307,4 +310,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/sherif0786/leetcode/tree/master/0877-stone-game) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/sherif0786/leetcode/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/sherif0786/leetcode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
