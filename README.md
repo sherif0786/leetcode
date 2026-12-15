@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sherif0786/leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/sherif0786/leetcode/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/sherif0786/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/sherif0786/leetcode/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/sherif0786/leetcode/tree/master/0221-maximal-square) |
 | [0376-wiggle-subsequence](https://github.com/sherif0786/leetcode/tree/master/0376-wiggle-subsequence) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/sherif0786/leetcode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sherif0786/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/sherif0786/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/sherif0786/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/sherif0786/leetcode/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/sherif0786/leetcode/tree/master/0209-minimum-size-subarray-sum) |
