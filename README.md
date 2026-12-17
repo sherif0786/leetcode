@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/sherif0786/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/sherif0786/leetcode/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/sherif0786/leetcode/tree/master/0075-sort-colors) |
+| [0141-linked-list-cycle](https://github.com/sherif0786/leetcode/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/sherif0786/leetcode/tree/master/0189-rotate-array) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sherif0786/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/sherif0786/leetcode/tree/master/0455-assign-cookies) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sherif0786/leetcode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/sherif0786/leetcode/tree/master/0041-first-missing-positive) |
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
+| [0141-linked-list-cycle](https://github.com/sherif0786/leetcode/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/sherif0786/leetcode/tree/master/0217-contains-duplicate) |
 | [0500-keyboard-row](https://github.com/sherif0786/leetcode/tree/master/0500-keyboard-row) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/sherif0786/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
@@ -342,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/sherif0786/leetcode/tree/master/0394-decode-string) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/sherif0786/leetcode/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/sherif0786/leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
