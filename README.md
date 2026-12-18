@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sherif0786/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0063-unique-paths-ii](https://github.com/sherif0786/leetcode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/sherif0786/leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/sherif0786/leetcode/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/sherif0786/leetcode/tree/master/0139-word-break) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sherif0786/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/sherif0786/leetcode/tree/master/0041-first-missing-positive) |
 | [0054-spiral-matrix](https://github.com/sherif0786/leetcode/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/sherif0786/leetcode/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/sherif0786/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/sherif0786/leetcode/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/sherif0786/leetcode/tree/master/0118-pascals-triangle) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/sherif0786/leetcode/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/sherif0786/leetcode/tree/master/0063-unique-paths-ii) |
 | [0221-maximal-square](https://github.com/sherif0786/leetcode/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sherif0786/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 ## Simulation
