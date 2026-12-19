@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sherif0786/leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sherif0786/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/sherif0786/leetcode/tree/master/0041-first-missing-positive) |
+| [0047-permutations-ii](https://github.com/sherif0786/leetcode/tree/master/0047-permutations-ii) |
 | [0054-spiral-matrix](https://github.com/sherif0786/leetcode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/sherif0786/leetcode/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/sherif0786/leetcode/tree/master/0075-sort-colors) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/sherif0786/leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/sherif0786/leetcode/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/sherif0786/leetcode/tree/master/0257-binary-tree-paths) |
 ## Bit Manipulation
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/sherif0786/leetcode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/sherif0786/leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/sherif0786/leetcode/tree/master/0217-contains-duplicate) |
 | [0324-wiggle-sort-ii](https://github.com/sherif0786/leetcode/tree/master/0324-wiggle-sort-ii) |
